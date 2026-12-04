@@ -71,6 +71,7 @@ Laptop CPUs (ThinkPad models at end of description):
 | 18640 |  3066 |  8₂  |  15W |  FP6 | 23.1 | 2.0 t4.5 | AMD Ryzen 7 7730U (ThinkPad E14 G5)
 |  5956 |  2103 |  4₂  |  15W | -    | 20.2 | 1.7 t4.4 | Intel Core i5-10310U (X1 Carbon G8)
 |  6074 |  1976 |  4₂  |  15W | -    | 17.4 | 1.7 t3.6 | Intel Core i5-8350U (X1 Carbon G6)
+|  3197 |  1627 |  2₂  |  15W | -    | 15.3 | 2.4 t3.0 | Intel Core i5-6300U (X1 Carbeon Gen4)
 |  2535 |  1567 |   2₂ |  35W | -    | 13.1 | 2.6 t3.2 | Intel Core i5-3230M (X230)
 |  2434 |  1567 |   2₂ |  35W | -    | 11.1 | 2.7 t3.4 | Intel Core i7-2620M (X220t)
 |  2232 |  1567 |   2₂ |  35W | -    | 11.1 | 2.5 t3.2 | Intel Core i5-2520M (X220t)
