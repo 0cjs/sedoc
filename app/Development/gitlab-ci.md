@@ -103,7 +103,7 @@ __Job parameters:__
     `on_success` (default), `on_failure`, `always`
   - `expire_in`: When to delete (overridden with 'Keep' button in UI), e.g.
     `3 min 4 sec`, `2h20min`, `6 mos 2 weeks and 1d`.
-* `cache`: See <https://docs.gitlab.com/ee/ci/yaml/README.html#cache>.
+* `cache`: See <https://docs.gitlab.com/ci/yaml/#cache>.
   You can use `*` globs, but may not end dirs with a `/`.
 * `before_script`, `after_script`: list or multi-line string (but
   multi-line string not accepted in older versions?). `before_script` and
@@ -245,15 +245,15 @@ at some point. The current (11.x, maybe earlier?) URLs and their old
 [Docker config]: https://docs.gitlab.com/ee/ci/docker/using_docker_images.html
 [Docker executor]: https://docs.gitlab.com/runner/executors/docker.html
 [Environments]: https://docs.gitlab.com/ee/ci/environments.html
-[GitLab CI]: https://docs.gitlab.com/ee/ci/README.html
+[GitLab CI]: https://docs.gitlab.com/ci/
 [GitLab]: https://gitlab.com
-[When]: https://docs.gitlab.com/ee/ci/yaml/README.html#when
+[When]: https://docs.gitlab.com/ci/yaml/#when
 [YAML]: https://en.wikipedia.org/wiki/YAML#Syntax
-[`GIT_CHECKOUT`]: https://docs.gitlab.com/ee/ci/yaml/README.html#git-checkout
-[`GIT_STRATEGY`]: https://docs.gitlab.com/ee/ci/yaml/README.html#git-strategy
-[`artifacts`]: https://docs.gitlab.com/ee/ci/yaml/README.html#artifacts
-[`dependencies`]: https://docs.gitlab.com/ee/ci/yaml/README.html#dependencies
-[`environment`]: https://docs.gitlab.com/ee/ci/yaml/README.html#environment
+[`GIT_CHECKOUT`]: https://docs.gitlab.com/ci/yaml/
+[`GIT_STRATEGY`]: https://docs.gitlab.com/ci/yaml/
+[`artifacts`]: https://docs.gitlab.com/ci/yaml/#artifacts
+[`dependencies`]: https://docs.gitlab.com/ci/yaml/#dependencies
+[`environment`]: https://docs.gitlab.com/ci/yaml/#environment
 [`extends`]: https://docs.gitlab.com/ee/ci/yaml/#extends
 [`include`]: https://docs.gitlab.com/ee/ci/yaml/#include
 [artifacts-wkurls]: https://docs.gitlab.com/ee/user/project/pipelines/job_artifacts.html#downloading-the-latest-artifacts
@@ -261,23 +261,23 @@ at some point. The current (11.x, maybe earlier?) URLs and their old
 [cache key]: https://docs.gitlab.com/ce/ci/yaml/README.html#cache-key
 [caching]: https://docs.gitlab.com/ce/ci/caching/
 [clear-cache]: https://docs.gitlab.com/ce/ci/runners/README.html#manually-clearing-the-runners-cache
-[configuration reference]: https://docs.gitlab.com/ee/ci/yaml/README.html
+[configuration reference]: https://docs.gitlab.com/ci/yaml/
 [depval]: https://docs.gitlab.com/ee/administration/job_artifacts.html#validation-for-dependencies
 [example build configs]: https://docs.gitlab.com/ee/ci/examples/README.html
 [extended-docker]: https://docs.gitlab.com/ce/ci/docker/using_docker_images.html#extended-docker-configuration-options
 [fair usage queue]: https://docs.gitlab.com/ee/ci/runners/README.html#how-shared-runners-pick-jobs
 [install]: https://about.gitlab.com/installation/
-[jobs]: https://docs.gitlab.com/ee/ci/yaml/README.html#jobs
-[manual action]: https://docs.gitlab.com/ee/ci/yaml/README.html#manual-actions
-[only and except]: https://docs.gitlab.com/ee/ci/yaml/README.html#only-and-except-simplified
+[jobs]: https://docs.gitlab.com/ci/yaml/
+[manual action]: https://docs.gitlab.com/ci/yaml/
+[only and except]: https://docs.gitlab.com/ci/yaml/
 [permissions]: https://docs.gitlab.com/ee/user/project/new_ci_build_permissions_model.html
 [pricing]: https://about.gitlab.com/pricing/
 [refcard]: http://yaml.org/refcard.html
-[secret variables]: https://docs.gitlab.com/ee/ci/variables/README.html#secret-variables
+[secret variables]: https://docs.gitlab.com/ci/variables/
 [shared or specific]: https://docs.gitlab.com/ee/ci/runners/README.html#shared-vs-specific-runners
 [shells]: https://docs.gitlab.com/runner/shells/README.html
-[special YAML features]: https://docs.gitlab.com/ee/ci/yaml/README.html#special-yaml-features
-[tracing]: https://docs.gitlab.com/ee/ci/variables/README.html#debug-tracing
+[special YAML features]: https://docs.gitlab.com/ci/yaml/
+[tracing]: https://docs.gitlab.com/ci/variables/
 [triggers]: https://docs.gitlab.com/ee/ci/triggers/README.html
-[variables]: https://docs.gitlab.com/ee/ci/variables/README.html
+[variables]: https://docs.gitlab.com/ci/variables/
 [yaml-anchors]: https://docs.gitlab.com/ee/ci/yaml/#anchors
