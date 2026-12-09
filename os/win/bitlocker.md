@@ -55,7 +55,11 @@ policy you can add a PIN by at an administrative command prompt:
     manage-bde -protectors -enable C:
 
     #   Other useful commands:
-    manage-bde -protectors -get C:                  # displays current
+    manage-bde -protectors -get C:                      # displays current
+    manage-bde -protectors -get C: > E:bitlocker-C.txt  # make copy on USB
+    manage-bde -protectors -disable C: -RebootCount 0   # disable until re-enabled
+    manage-bde -protectors -enable C:
+
 
 Some sources indicate that if using BitLocker without a TPM you must
 use a startup key from an external drive. This is not the case, at
