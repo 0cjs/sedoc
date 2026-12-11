@@ -132,15 +132,15 @@ permissions.
 [RFC-7644]: https://tools.ietf.org/html/rfc7644
 [SCIM API]: https://docs.gitlab.com/ce/api/scim.html
 [`python-gitlab`]: https://pypi.org/project/python-gitlab/
-[api]: https://docs.gitlab.com/ce/api/README.html
-[deploy keys]: https://docs.gitlab.com/ce/ssh/README.html#deploy-keys
-[impersonation tokens]: https://docs.gitlab.com/ce/api/README.html#impersonation-tokens
-[personal access tokens]: https://docs.gitlab.com/ce/api/README.html#personal-access-tokens
+[api]: https://docs.gitlab.com/api/rest/
+[deploy keys]: https://docs.gitlab.com/user/ssh/
+[impersonation tokens]: https://docs.gitlab.com/api/rest/
+[personal access tokens]: https://docs.gitlab.com/api/rest/
 [pipy-gitlab]: https://pypi.org/search/?q=gitlab&o=&c=Intended+Audience+%3A%3A+Developers
 [python-gitlab-docs]: http://python-gitlab.readthedocs.org/en/stable/
 [python-gitlab-github]: https://github.com/python-gitlab/python-gitlab
 [scopes]: https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html#limiting-scopes-of-a-personal-access-token
 [services api]: https://docs.gitlab.com/ce/api/services.html
 [session-cookie]: https://gist.github.com/gpocentek/bd4c3fbf8a6ce226ebddc4aad6b46c0a
-[sudo]: https://docs.gitlab.com/ce/api/README.html#sudo
+[sudo]: https://docs.gitlab.com/api/rest/
 [api-statuscodes]: https://docs.gitlab.com/ee/api/#status-codes
